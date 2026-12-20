@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-20T06:32:33.468933Z",
+  "generated_at": "2026-12-20T13:29:41.915190Z",
   "schema": "window.source-health.v1",
   "youtube": {
     "Iz0rFcyHf1k": {
-      "checked_at": "2026-12-20T06:32:29.486884Z",
+      "checked_at": "2026-12-20T13:29:37.969027Z",
       "healthy": false
     },
     "Nwnk_jmAMyk": {
-      "checked_at": "2026-12-20T06:32:30.469752Z",
+      "checked_at": "2026-12-20T13:29:39.004226Z",
       "healthy": false
     },
     "fuCeRkeDxtQ": {
-      "checked_at": "2026-12-20T06:32:31.474993Z",
+      "checked_at": "2026-12-20T13:29:40.039406Z",
       "healthy": false
     },
     "nNTVZKz219U": {
-      "checked_at": "2026-12-20T06:32:32.618461Z",
+      "checked_at": "2026-12-20T13:29:41.011621Z",
       "healthy": false
     },
     "qh6Nqiq6LIg": {
-      "checked_at": "2026-12-20T06:32:33.468913Z",
+      "checked_at": "2026-12-20T13:29:41.915172Z",
       "healthy": false
     }
   }
